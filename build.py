@@ -2,6 +2,7 @@
 import base64, json, re, zipfile
 from pathlib import Path
 from opencc import OpenCC
+from build_xhs import build_xhs
 ROOT=Path(__file__).parent
 def jsjson(v):return json.dumps(v,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c')
 def uri(path,mime):return 'data:'+mime+';base64,'+base64.b64encode((ROOT/path).read_bytes()).decode()
@@ -27,9 +28,10 @@ def build():
  editor=(ROOT/'editor.tpl').read_text().replace('__CSS__',css).replace('__EDITOR_PAYLOAD__','const UM_EDITOR='+jsjson(editor_payload)+';')
  (ROOT/'editor.html').write_text(editor)
  files=['index.html','style.css','data.js','engine.js','app.js','assets/hat.svg','assets/icon.svg','assets/music.mp3']
- for name,extra in [('UM-Web-'+data['version']+'.zip',['editor.html']),('UM-XHS-'+data['version']+'.zip',[])]:
+ for name,extra in [('UM-Web-'+data['version']+'.zip',['editor.html'])]:
   with zipfile.ZipFile(dist/name,'w',zipfile.ZIP_DEFLATED) as z:
    for f in files+extra:z.write(ROOT/f,f)
  (dist/('UM-Editor-'+data['version']+'.html')).write_text(editor)
+ build_xhs()
  print(json.dumps({'outputs':[{'name':p.name,'bytes':p.stat().st_size}for p in dist.iterdir() if p.is_file()]},ensure_ascii=False))
 if __name__=='__main__':build()

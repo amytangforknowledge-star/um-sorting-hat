@@ -69,7 +69,7 @@ node test_engine.js
 | 输出 | 用途 |
 | --- | --- |
 | `dist/UM-Web-1.0.1.zip` | 网页部署包，含编辑器 |
-| `dist/UM-XHS-1.0.1.zip` | 小红书运行包，根目录为index.html，无外层文件夹 |
+| `dist/UM-XHS-1.0.2.zip` | 小红书运行包，生成证书后再明确点击保存到相册；根目录为index.html |
 | `dist/UM-Offline-1.0.1.html` | 含插画、音乐、题库的独立离线网页 |
 | `dist/UM-Editor-1.0.1.html` | 独立离线编辑器 |
 
