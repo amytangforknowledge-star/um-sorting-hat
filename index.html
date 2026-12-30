@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#102b4a">
+  <meta name="description" content="18道澳大校园奇遇选择题，探索你的学院、研究院与学科兴趣。唐杉原创，非澳大官方项目。">
+  <title>澳大分院帽 · UM Sorting Hat</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="澳大分院帽首页"><span class="brand-monogram">UM<span>✦</span></span><span class="brand-type">澳大分院帽<small>SORTING HAT · UNOFFICIAL</small></span></a>
+    <nav aria-label="页面工具"><button id="catalog-button" class="text-button">学术图鉴</button><button id="lang-button" class="pill" aria-label="切换为繁体中文">繁</button><button id="audio-button" class="pill" aria-pressed="false">♫ 音乐关</button></nav>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer><span>© 2026 唐杉｜创作与开发</span><span>非澳大官方项目 · 趣味兴趣匹配</span><button id="about-button" class="text-button">方法与来源</button></footer>
+  <dialog id="info-dialog"><div class="dialog-head"><h2 id="dialog-title"></h2><button id="dialog-close" class="pill" aria-label="关闭">×</button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <audio id="bgm" loop preload="none" src="assets/music.mp3"></audio>
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

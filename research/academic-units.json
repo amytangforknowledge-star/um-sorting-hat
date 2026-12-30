@@ -1,0 +1,505 @@
+{
+  "checked_date": "2026-12-30",
+  "source": "https://www.um.edu.mo/zh-hant/academics/",
+  "scope": "Official academic-unit directory only; departments and centres are not degree programmes.",
+  "degree_programmes_verified": false,
+  "units": [
+    {
+      "name_zh_hant": "人文學院",
+      "url": "https://fah.um.edu.mo/?lang=zh-hant",
+      "children": [
+        {
+          "name_zh_hant": "美術系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "中國語言文學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "英文系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "歷史系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "日文系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "葡文系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "哲學與宗教學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "英語中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "數字藝術中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "中國歷史文化中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "語言學研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "中葡雙語教學暨培訓中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "翻譯傳譯認知研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "孔子學院",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "南國人文研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "葡亞研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "工商管理學院",
+      "url": "https://fba.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "會計及資訊管理學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "金融及商業經濟學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "管理及市場學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "綜合度假村及旅遊管理學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "博彩研究所",
+          "kind": "research_institute",
+          "url": null
+        },
+        {
+          "name_zh_hant": "商業研究及培訓中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "旅遊及綜合度假村研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "設計學院",
+      "url": "https://fds.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "建築及城市設計系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "工業設計系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "視覺傳達設計系",
+          "kind": "department",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "教育學院",
+      "url": "https://fed.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "藝術與體育教育中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "教育心理與幼兒教育中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "語言教育中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "科技與人工智能教育中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "教育測驗與評核研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "工學院",
+      "url": "https://feg.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "生物醫學工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "土木及環境工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "電機及計算機工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "機電工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "材料科學及工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "海洋科學及技術系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "區域海洋研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "信息學院",
+      "url": "https://fic.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "人工智能系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "計算機科學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "電子及通信工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "金融科技及商業智能系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "微電子系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "機器人系",
+          "kind": "department",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "法學院",
+      "url": "https://fll.um.edu.mo/?lang=zh-hant",
+      "children": [
+        {
+          "name_zh_hant": "澳門法學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "環球法律學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "法律研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "憲法與基本法研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "實證法學研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "中國-葡語國家司法法律研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "醫學院",
+      "url": "https://fmd.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "生物醫學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "臨床醫學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "藥用食品及營養科學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "藥學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "公共衛生及醫藥管理學系",
+          "kind": "department",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "理學院",
+      "url": "https://fsc.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "生物學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "化學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "數學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "物理系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "應用數學研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "社會科學學院",
+      "url": "https://fss.um.edu.mo/?lang=zh-hant",
+      "children": [
+        {
+          "name_zh_hant": "傳播系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "經濟學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "政府與行政學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "心理學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "社會學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "制度與機制設計中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "粵港澳大灣區研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "全球與公共事務研究所",
+          "kind": "research_institute",
+          "url": null
+        },
+        {
+          "name_zh_hant": "俄羅斯中心",
+          "kind": "centre",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "榮譽學院",
+      "url": "https://hc.um.edu.mo/",
+      "children": []
+    },
+    {
+      "name_zh_hant": "人文社科高等研究院",
+      "url": "https://ias.um.edu.mo/?lang=zh-hant",
+      "children": []
+    },
+    {
+      "name_zh_hant": "應用物理及材料工程研究院",
+      "url": "https://iapme.um.edu.mo/?lang=zh-hant",
+      "children": []
+    },
+    {
+      "name_zh_hant": "人工智能與腦科學研究院",
+      "url": "https://iaibs.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "通用人工智能研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "認知與腦科學研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "數據科學研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "機器人研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "中華醫藥研究院",
+      "url": "https://sklqrcm.um.edu.mo/?lang=zh-hant",
+      "children": []
+    },
+    {
+      "name_zh_hant": "協同創新研究院",
+      "url": "https://ici.um.edu.mo/?lang=zh-hant",
+      "children": [
+        {
+          "name_zh_hant": "工程研究及檢測中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "創新創業中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "科學暨工程科普推廣中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "澳門轉化醫學創新研究院",
+          "kind": "research_institute",
+          "url": null
+        }
+      ]
+    },
+    {
+      "name_zh_hant": "微電子研究院",
+      "url": "https://ime.um.edu.mo/zh-hant/",
+      "children": []
+    },
+    {
+      "name_zh_hant": "智慧城市技術研究院",
+      "url": "https://skliotsc.um.edu.mo/?lang=zh-hant",
+      "children": []
+    },
+    {
+      "name_zh_hant": "亞太經濟與管理研究所",
+      "url": "http://apaemdev.pclan.umac.mo/?lang=zh-hant",
+      "children": []
+    },
+    {
+      "name_zh_hant": "澳門研究中心",
+      "url": "https://cms.um.edu.mo/?lang=zh-hant",
+      "children": []
+    }
+  ]
+}

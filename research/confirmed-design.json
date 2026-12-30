@@ -1,0 +1,31 @@
+{
+  "title": "澳大分院帽",
+  "repository": "amytangforknowledge-star/um-sorting-hat",
+  "repository_visibility": "public",
+  "repository_created": false,
+  "question_structure": {"personality": 6, "interest": 8, "adaptive": 4, "total": 18, "options_per_question": 4},
+  "primary_results": ["faculty", "research_institute", "research_academy"],
+  "honours_college": {"presentation": "additional_badge", "official_selection_claim": false},
+  "language": {"default": "zh-Hans", "switch": "zh-Hant", "preserve_progress": true},
+  "visual": "blue-gold-campus",
+  "copy_tone": "gentle-narrative",
+  "questions_tone": "UM-campus-surreal-light-humour",
+  "participant_name": {"optional": true, "per_run": true, "on_certificate": true},
+  "creator": "唐杉",
+  "copyright": "© 2026 唐杉｜创作与开发",
+  "disclaimer": "非澳大官方项目；原创校园人格与兴趣趣味测试",
+  "logo": "original-campus-illustration-and-text-only",
+  "audio": {"background": "original-gentle-piano-and-ambient", "sfx": true, "user_gesture_required": true, "mute_control": true},
+  "reveal": {"seconds": 3, "skippable": true},
+  "editor": true,
+  "processing": "local-device-only",
+  "deliverables": ["github-source", "xiaohongshu-package"],
+  "programme_verification": {
+    "retrieved_date": "2026-12-30",
+    "masters_page_updated": "2026-12-10",
+    "admission_year": "2027/2028",
+    "masters_source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/",
+    "doctoral_source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/",
+    "note": "An admissions listing is not proof every future programme is operational. Pending-approval programmes must be labelled separately."
+  }
+}

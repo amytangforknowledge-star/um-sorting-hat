@@ -1,0 +1,1588 @@
+{
+  "checked": "2026-12-30",
+  "units": [
+    {
+      "name_zh_hant": "人文學院",
+      "url": "https://fah.um.edu.mo/?lang=zh-hant",
+      "children": [
+        {
+          "name_zh_hant": "美術系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "中國語言文學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "英文系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "歷史系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "日文系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "葡文系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "哲學與宗教學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "英語中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "數字藝術中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "中國歷史文化中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "語言學研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "中葡雙語教學暨培訓中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "翻譯傳譯認知研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "孔子學院",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "南國人文研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "葡亞研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "文學碩士學位",
+            "中國歷史文化",
+            "英語研究",
+            "翻譯 (",
+            "英漢)",
+            "哲學",
+            "葡語",
+            "語言學",
+            "文學和文化研究",
+            "中葡翻譯",
+            "哲學碩士學位",
+            "漢語語言學",
+            "中國文學",
+            "歷史學",
+            "藝術碩士學位"
+          ],
+          "links": [
+            {
+              "name": "中國歷史文化",
+              "url": "https://fah.um.edu.mo/master-of-arts-in-chinese-history-and-culture/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "英語研究",
+              "url": "https://fah.um.edu.mo/master-of-arts-in-english-studies/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "翻譯 (",
+              "url": "https://fah.um.edu.mo/master-of-arts-in-translation-studies/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "英漢)",
+              "url": "https://fah.um.edu.mo/master-of-arts-in-translation-studies/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學",
+              "url": "https://fah.um.edu.mo/master-of-arts-in-philosophy/",
+              "pending": false
+            },
+            {
+              "name": "葡語",
+              "url": "https://fah.um.edu.mo/master-of-arts-in-portuguese/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "語言學",
+              "url": "https://fah.um.edu.mo/master-of-arts-in-portuguese/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "文學和文化研究",
+              "url": "https://fah.um.edu.mo/master-of-arts-in-portuguese/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "中葡翻譯",
+              "url": "https://fah.um.edu.mo/master-of-arts-in-portuguese/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "漢語語言學",
+              "url": "https://fah.um.edu.mo/master-of-philosophy-in-chinese-linguistics/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "中國文學",
+              "url": "https://fah.um.edu.mo/master-of-philosophy-in-chinese-literature/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "歷史學",
+              "url": "https://fah.um.edu.mo/master-of-philosophy-in-history-for-in-take-in-academic-year-2023-2024/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "藝術碩士學位",
+              "url": "https://fah.um.edu.mo/department-of-arts-and-design/programmes/?lang=zh-hant",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "藝術博士學位",
+            "哲學博士學位 (語言學 – 漢語)",
+            "哲學博士學位 (語言學 – 英語)",
+            "哲學博士學位 (語言學 – 葡語)",
+            "哲學博士學位 (文學 – 中文)",
+            "哲學博士學位 (文學 – 英文)",
+            "哲學博士學位 (文學及跨文化研究 – 葡文)",
+            "哲學博士學位 (哲學及宗教學)",
+            "哲學博士學位 (歷史學)"
+          ],
+          "links": [
+            {
+              "name": "藝術博士學位",
+              "url": "https://fah.um.edu.mo/doctor-of-fine-arts-programme/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (語言學 – 漢語)",
+              "url": "https://fah.um.edu.mo/phd-in-linguistics-chinese/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (語言學 – 英語)",
+              "url": "https://fah.um.edu.mo/phd-in-linguistics-english/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (語言學 – 葡語)",
+              "url": "https://fah.um.edu.mo/phd-in-linguistics-portuguese-2/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (文學 – 中文)",
+              "url": "https://fah.um.edu.mo/phd-in-literary-studies-chinese/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (文學 – 英文)",
+              "url": "https://fah.um.edu.mo/phd-in-literary-studies-english/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (文學及跨文化研究 – 葡文)",
+              "url": "https://fah.um.edu.mo/phd-in-literary-and-intercultural-studies-portuguese/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (哲學及宗教學)",
+              "url": "https://fah.um.edu.mo/phd-in-philosophy-and-religious-studies/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (歷史學)",
+              "url": "https://fah.um.edu.mo/phd-in-history/?lang=zh-hant",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "工商管理學院",
+      "url": "https://fba.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "會計及資訊管理學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "金融及商業經濟學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "管理及市場學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "綜合度假村及旅遊管理學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "博彩研究所",
+          "kind": "research_institute",
+          "url": null
+        },
+        {
+          "name_zh_hant": "商業研究及培訓中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "旅遊及綜合度假村研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "高級管理人員",
+            "工商管理碩士學位",
+            "工商管理碩士學位",
+            "理學碩士學位",
+            "會計學",
+            "商業分析",
+            "金融學",
+            "國際綜合度假村管理"
+          ],
+          "links": [
+            {
+              "name": "高級管理人員",
+              "url": "https://emba.fba.um.edu.mo/?lang=en",
+              "pending": false
+            },
+            {
+              "name": "工商管理碩士學位",
+              "url": "https://emba.fba.um.edu.mo/?lang=en",
+              "pending": false
+            },
+            {
+              "name": "工商管理碩士學位",
+              "url": "https://fba.um.edu.mo/zh-hant/pgraduate/mba/",
+              "pending": false
+            },
+            {
+              "name": "會計學",
+              "url": "https://fba.um.edu.mo/zh-hant/pgraduate/act/",
+              "pending": false
+            },
+            {
+              "name": "商業分析",
+              "url": "https://fba.um.edu.mo/zh-hant/pgraduate/mscba/",
+              "pending": false
+            },
+            {
+              "name": "金融學",
+              "url": "https://mscfin.fba.um.edu.mo/",
+              "pending": false
+            },
+            {
+              "name": "國際綜合度假村管理",
+              "url": "https://fba.um.edu.mo/zh-hant/pgraduate/iirm/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "工商管理博士學位",
+            "哲學博士學位 (工商管理)",
+            "會計學",
+            "商業分析",
+            "金融學",
+            "商業經濟學",
+            "管理學",
+            "市場學",
+            "綜合度假村與博彩管理",
+            "款待與旅遊管理"
+          ],
+          "links": [
+            {
+              "name": "工商管理博士學位",
+              "url": "https://dba.fba.um.edu.mo/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (工商管理)",
+              "url": "https://fba.um.edu.mo/zh-hant/postgraduate-studies-phd-programmes/phd/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "設計學院",
+      "url": "https://fds.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "建築及城市設計系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "工業設計系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "視覺傳達設計系",
+          "kind": "department",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "設計學碩士學位 (工業設計) 課程",
+            "設計學碩士學位 (視覺傳達設計) 課程"
+          ],
+          "links": [
+            {
+              "name": "設計學碩士學位 (工業設計) 課程",
+              "url": "https://fds.um.edu.mo/zh-hant/master-of-design-in-industrial-design/",
+              "pending": false
+            },
+            {
+              "name": "設計學碩士學位 (視覺傳達設計) 課程",
+              "url": "https://fds.um.edu.mo/zh-hant/master-of-design-in-visual-communication-design/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "設計學博士學位 (工業設計)",
+            "設計學博士學位 (視覺傳達設計)"
+          ],
+          "links": [
+            {
+              "name": "設計學博士學位 (工業設計)",
+              "url": "https://fds.um.edu.mo/zh-hant/doctor-of-design-in-industrial-design/",
+              "pending": false
+            },
+            {
+              "name": "設計學博士學位 (視覺傳達設計)",
+              "url": "https://fds.um.edu.mo/zh-hant/doctor-of-design-in-visual-communication-design/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "教育學院",
+      "url": "https://fed.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "藝術與體育教育中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "教育心理與幼兒教育中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "語言教育中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "科技與人工智能教育中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "教育測驗與評核研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "哲學碩士學位",
+            "教育學",
+            "課程與教學",
+            "中文教育",
+            "英語教育",
+            "數學教育",
+            "教育行政",
+            "幼兒教育",
+            "教育心理學",
+            "體育教學及運動",
+            "文學碩士學位 (對母語為非英語人士的英語教學)",
+            "理學碩士學位 (人工智能與教育)",
+            "學士後教育證書",
+            "幼兒教育",
+            "小學教育",
+            "中學教育"
+          ],
+          "links": [
+            {
+              "name": "課程與教學",
+              "url": "https://fed.um.edu.mo/zh-hant/degree-programmes/",
+              "pending": false
+            },
+            {
+              "name": "中文教育",
+              "url": "https://fed.um.edu.mo/zh-hant/degree-programmes/",
+              "pending": false
+            },
+            {
+              "name": "英語教育",
+              "url": "https://fed.um.edu.mo/zh-hant/degree-programmes/",
+              "pending": false
+            },
+            {
+              "name": "數學教育",
+              "url": "https://fed.um.edu.mo/zh-hant/degree-programmes/",
+              "pending": false
+            },
+            {
+              "name": "教育行政",
+              "url": "https://fed.um.edu.mo/zh-hant/degree-programmes/",
+              "pending": false
+            },
+            {
+              "name": "幼兒教育",
+              "url": "https://fed.um.edu.mo/zh-hant/degree-programmes/",
+              "pending": false
+            },
+            {
+              "name": "教育心理學",
+              "url": "https://fed.um.edu.mo/zh-hant/degree-programmes/",
+              "pending": false
+            },
+            {
+              "name": "體育教學及運動",
+              "url": "https://fed.um.edu.mo/zh-hant/degree-programmes/",
+              "pending": false
+            },
+            {
+              "name": "文學碩士學位 (對母語為非英語人士的英語教學)",
+              "url": "https://fed.um.edu.mo/zh-hant/master-of-arts-in-teaching-english-to-speakers-of-other-languages-programme-tesol/",
+              "pending": false
+            },
+            {
+              "name": "理學碩士學位 (人工智能與教育)",
+              "url": "https://fed.um.edu.mo/zh-hant/degree-programmes/master-of-science-in-artificial-intelligence-and-education-programme/",
+              "pending": false
+            },
+            {
+              "name": "幼兒教育",
+              "url": "https://fed.um.edu.mo/zh-hant/postgraduate-certificate-in-education-pgce/",
+              "pending": false
+            },
+            {
+              "name": "小學教育",
+              "url": "https://fed.um.edu.mo/zh-hant/primary-education-specialization/",
+              "pending": false
+            },
+            {
+              "name": "中學教育",
+              "url": "https://fed.um.edu.mo/zh-hant/secondary-education-specialization/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "教育博士學位",
+            "哲學博士學位 (教育學)"
+          ],
+          "links": [
+            {
+              "name": "教育博士學位",
+              "url": "https://fed.um.edu.mo/zh-hant/doctor-of-education-programme/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (教育學)",
+              "url": "https://fed.um.edu.mo/zh-hant/programme-offered/doctoral-degree-programme/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "工學院",
+      "url": "https://feg.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "生物醫學工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "土木及環境工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "電機及計算機工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "機電工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "材料科學及工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "海洋科學及技術系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "區域海洋研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "理學碩士學位",
+            "土木工程",
+            "海岸帶環境與安全",
+            "建造項目管理",
+            "電機及電腦工程",
+            "機電工程",
+            "智慧海洋技術",
+            "智能電網",
+            "智能醫學工程 *",
+            "(* 課程將於2027/2028學年推出，但須經相關政府部門批准。課程將於澳門特別行政區公報刊登後正式實施。)"
+          ],
+          "links": [
+            {
+              "name": "土木工程",
+              "url": "https://feg.um.edu.mo/zh-hant/cee/degrees/master/",
+              "pending": false
+            },
+            {
+              "name": "海岸帶環境與安全",
+              "url": "https://feg.um.edu.mo/zh-hant/ost/postgraduate/masterces/",
+              "pending": false
+            },
+            {
+              "name": "建造項目管理",
+              "url": "https://feg.um.edu.mo/zh-hant/cee/degrees/mastercpm/",
+              "pending": false
+            },
+            {
+              "name": "電機及電腦工程",
+              "url": "https://feg.um.edu.mo/zh-hant/ece/msc-programme/msc-programme-in-ece/",
+              "pending": false
+            },
+            {
+              "name": "機電工程",
+              "url": "https://feg.um.edu.mo/zh-hant/eme/msc-programme-eme/",
+              "pending": false
+            },
+            {
+              "name": "智慧海洋技術",
+              "url": "https://feg.um.edu.mo/zh-hant/ost/postgraduate/mastersot/",
+              "pending": false
+            },
+            {
+              "name": "智能電網",
+              "url": "https://feg.um.edu.mo/zh-hant/ece/msc-programme/msc-programme-in-smart-power-grid/",
+              "pending": false
+            },
+            {
+              "name": "智能醫學工程 *",
+              "url": "https://feg.um.edu.mo/zh-hant/bme/pg-mscime/",
+              "pending": true
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "哲學博士學位 (土木工程)",
+            "哲學博士學位 (電機及電腦工程)",
+            "哲學博士學位 (機電工程)"
+          ],
+          "links": [
+            {
+              "name": "哲學博士學位 (土木工程)",
+              "url": "https://feg.um.edu.mo/zh-hant/cee/degrees/phd/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (電機及電腦工程)",
+              "url": "https://feg.um.edu.mo/zh-hant/ece/phd-programme/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (機電工程)",
+              "url": "https://feg.um.edu.mo/zh-hant/eme/phd-programme/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "信息學院",
+      "url": "https://fic.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "人工智能系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "計算機科學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "電子及通信工程系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "金融科技及商業智能系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "微電子系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "機器人系",
+          "kind": "department",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "理學碩士學位",
+            "人工智能",
+            "計算機科學",
+            "金融科技",
+            "物聯網",
+            "機器人與自主系統"
+          ],
+          "links": [
+            {
+              "name": "人工智能",
+              "url": "https://fic.um.edu.mo/zh-hant/programmes/msc_artificial_intelligence/",
+              "pending": false
+            },
+            {
+              "name": "計算機科學",
+              "url": "https://fic.um.edu.mo/zh-hant/programmes/msc_computer_science/",
+              "pending": false
+            },
+            {
+              "name": "金融科技",
+              "url": "https://fic.um.edu.mo/zh-hant/programmes/msc_financial_technology/",
+              "pending": false
+            },
+            {
+              "name": "物聯網",
+              "url": "https://fic.um.edu.mo/zh-hant/programmes/msc_iot/",
+              "pending": false
+            },
+            {
+              "name": "機器人與自主系統",
+              "url": "https://fic.um.edu.mo/zh-hant/programmes/msc_ras/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "哲學博士學位 (電腦科學)",
+            "哲學博士學位 (電機及電腦工程)",
+            "哲學博士學位 (機電工程)"
+          ],
+          "links": [
+            {
+              "name": "哲學博士學位 (電腦科學)",
+              "url": "https://fic.um.edu.mo/zh-hant/programmes/phd_computer_science/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (電機及電腦工程)",
+              "url": "https://feg.um.edu.mo/zh-hant/ece/phd-programme/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (機電工程)",
+              "url": "https://feg.um.edu.mo/zh-hant/eme/phd-programme/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "法學院",
+      "url": "https://fll.um.edu.mo/?lang=zh-hant",
+      "children": [
+        {
+          "name_zh_hant": "澳門法學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "環球法律學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "法律研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "憲法與基本法研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "實證法學研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "中國-葡語國家司法法律研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "法學碩士學位 (中文)",
+            "憲法、基本法與行政法",
+            "刑法與刑事訴訟法",
+            "民法與知識產權法",
+            "國際商法",
+            "法學碩士學位 － 歐盟法、國際法及比較法 (英文)",
+            "歐盟法",
+            "國際法",
+            "比較法",
+            "法學碩士學位 － 國際商法 (英文)",
+            "法學碩士學位 － 法學 (葡文)",
+            "法學碩士學位 － 政法學 (葡文)",
+            "法學碩士學位 (澳門法實務)",
+            "澳門法律導論",
+            "法學碩士學位 (法律與科技)"
+          ],
+          "links": [
+            {
+              "name": "憲法、基本法與行政法",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-chinese-language/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "刑法與刑事訴訟法",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-chinese-language/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "民法與知識產權法",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-chinese-language/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "國際商法",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-chinese-language/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "歐盟法",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-european-union-law-english-international-and-comparative-law-english/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "國際法",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-european-union-law-english-international-and-comparative-law-english/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "比較法",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-european-union-law-english-international-and-comparative-law-english/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "法學碩士學位 － 國際商法 (英文)",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-international-business-law-english/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "法學碩士學位 － 法學 (葡文)",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-portuguese-language/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "法學碩士學位 － 政法學 (葡文)",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-and-postgraduate-of-law-in-portuguese-language/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "法學碩士學位 (澳門法實務)",
+              "url": "https://fll.um.edu.mo/programme/master-and-postgraduate/master-of-law-in-macau-law-and-practice/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "澳門法律導論",
+              "url": "https://fll.um.edu.mo/programme/postgraduate-diploma-programme/introduction-to-macau-law-programme/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "法學碩士學位 (法律與科技)",
+              "url": "https://fll.um.edu.mo/master-of-law-in-law-and-technology/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "應用法學博士學位",
+            "哲學博士學位 (法學)",
+            "憲法、基本法與行政法學",
+            "民商法學",
+            "比較法學",
+            "刑事法學",
+            "歐盟法學",
+            "國際商法與爭議解決",
+            "國際法學",
+            "法哲學與法制史",
+            "科技法與醫療法"
+          ],
+          "links": [
+            {
+              "name": "應用法學博士學位",
+              "url": "https://fll.um.edu.mo/doctor-of-applied-jurisprudence-programme/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (法學)",
+              "url": "https://fll.um.edu.mo/programme/doctor/?lang=zh-hant",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "醫學院",
+      "url": "https://fmd.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "生物醫學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "臨床醫學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "藥用食品及營養科學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "藥學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "公共衛生及醫藥管理學系",
+          "kind": "department",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "理學碩士學位 (全球公共衞生)",
+            "哲學碩士學位 (功能食品及營養科學)"
+          ],
+          "links": [
+            {
+              "name": "理學碩士學位 (全球公共衞生)",
+              "url": "https://fmd.um.edu.mo/zh-hant/programmes/masters-degree-programmes/master-of-science-in-global-public-health/",
+              "pending": false
+            },
+            {
+              "name": "哲學碩士學位 (功能食品及營養科學)",
+              "url": "https://fmd.um.edu.mo/zh-hant/programmes/masters-degree-programmes/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "公共衛生博士學位",
+            "哲學博士學位 (生物醫藥)"
+          ],
+          "links": [
+            {
+              "name": "公共衛生博士學位",
+              "url": "https://fmd.um.edu.mo/zh-hant/programmes/doctoral-degree-programmes/doctor-of-public-health-drph/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (生物醫藥)",
+              "url": "https://fmd.um.edu.mo/zh-hant/programmes/doctoral-degree-programmes/doctor-of-philosophy-in-biomedical-sciences/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "理學院",
+      "url": "https://fsc.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "生物學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "化學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "數學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "物理系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "應用數學研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "理學碩士學位 (數學)",
+            "哲學碩士學位 (生物人工智能) *",
+            "(* 課程將於2027/2028學年推出，但須經相關政府部門批准。課程將於澳門特別行政區公報刊登後正式實施。)"
+          ],
+          "links": [
+            {
+              "name": "理學碩士學位 (數學)",
+              "url": "https://fsc.um.edu.mo/zh-hant/mth/msc-in-mathematics/",
+              "pending": false
+            },
+            {
+              "name": "哲學碩士學位 (生物人工智能) *",
+              "url": "https://fsc.um.edu.mo/zh-hant/bio/master-of-philosophy-in-artificial-intelligence-for-biology/",
+              "pending": true
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "哲學博士學位 (數學)"
+          ],
+          "links": [
+            {
+              "name": "哲學博士學位 (數學)",
+              "url": "https://fsc.um.edu.mo/zh-hant/mth/phd-in-mathematics/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "社會科學學院",
+      "url": "https://fss.um.edu.mo/?lang=zh-hant",
+      "children": [
+        {
+          "name_zh_hant": "傳播系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "經濟學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "政府與行政學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "心理學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "社會學系",
+          "kind": "department",
+          "url": null
+        },
+        {
+          "name_zh_hant": "制度與機制設計中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "粵港澳大灣區研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "全球與公共事務研究所",
+          "kind": "research_institute",
+          "url": null
+        },
+        {
+          "name_zh_hant": "俄羅斯中心",
+          "kind": "centre",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "文學碩士學位",
+            "傳播學 (傳播與新媒體)",
+            "社會科學碩士學位",
+            "經濟學",
+            "歐洲事務",
+            "臨床心理學",
+            "犯罪學與刑事司法",
+            "國際關係",
+            "公共行政",
+            "哲學碩士學位 (澳門研究)"
+          ],
+          "links": [
+            {
+              "name": "傳播學 (傳播與新媒體)",
+              "url": "https://comm.fss.um.edu.mo/masters-program/",
+              "pending": false
+            },
+            {
+              "name": "經濟學",
+              "url": "https://econ.fss.um.edu.mo/master/",
+              "pending": false
+            },
+            {
+              "name": "歐洲事務",
+              "url": "https://gpa.fss.um.edu.mo/european-studies/",
+              "pending": false
+            },
+            {
+              "name": "臨床心理學",
+              "url": "https://www.um.edu.mo/fss/psychology/master.html",
+              "pending": false
+            },
+            {
+              "name": "犯罪學與刑事司法",
+              "url": "https://soc.fss.um.edu.mo/postgraduate-study/master-programme/",
+              "pending": false
+            },
+            {
+              "name": "國際關係",
+              "url": "https://gpa.fss.um.edu.mo/mssire2025/",
+              "pending": false
+            },
+            {
+              "name": "公共行政",
+              "url": "https://gpa.fss.um.edu.mo/public-administration/",
+              "pending": false
+            },
+            {
+              "name": "哲學碩士學位 (澳門研究)",
+              "url": "https://cms.um.edu.mo/introduction-to-pmss-mos/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "公共行政博士學位",
+            "哲學博士學位 (傳播學)",
+            "哲學博士學位 (經濟學)",
+            "哲學博士學位 (心理學)",
+            "哲學博士學位 (社會學)",
+            "哲學博士學位 (公共行政)",
+            "哲學博士學位 (政治學)"
+          ],
+          "links": [
+            {
+              "name": "公共行政博士學位",
+              "url": "https://dpa.fss.um.edu.mo/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (傳播學)",
+              "url": "https://comm.fss.um.edu.mo/phd-program/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (經濟學)",
+              "url": "https://econ.fss.um.edu.mo/objectives-phd",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (心理學)",
+              "url": "https://www.um.edu.mo/fss/psychology/doctoral.html",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (社會學)",
+              "url": "https://soc.fss.um.edu.mo/postgraduate-study/ph-d-programme/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (公共行政)",
+              "url": "https://gpa.fss.um.edu.mo/ph-d-in-public-administration/",
+              "pending": false
+            },
+            {
+              "name": "哲學博士學位 (政治學)",
+              "url": "https://gpa.fss.um.edu.mo/ph-d-in-political-science/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "榮譽學院",
+      "url": "https://hc.um.edu.mo/",
+      "children": [],
+      "programme_groups": [],
+      "primaryEligible": false
+    },
+    {
+      "name_zh_hant": "人文社科高等研究院",
+      "url": "https://ias.um.edu.mo/?lang=zh-hant",
+      "children": [],
+      "programme_groups": [],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "應用物理及材料工程研究院",
+      "url": "https://iapme.um.edu.mo/?lang=zh-hant",
+      "children": [],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "理學碩士學位 (創新材料)"
+          ],
+          "links": [
+            {
+              "name": "理學碩士學位 (創新材料)",
+              "url": "https://iapme.um.edu.mo/master/?lang=zh-hant",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "哲學博士學位 (應用物理及材料工程)"
+          ],
+          "links": [
+            {
+              "name": "哲學博士學位 (應用物理及材料工程)",
+              "url": "https://iapme.um.edu.mo/programmes/phd/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "人工智能與腦科學研究院",
+      "url": "https://iaibs.um.edu.mo/zh-hant/",
+      "children": [
+        {
+          "name_zh_hant": "通用人工智能研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "認知與腦科學研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "數據科學研究中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "機器人研究中心",
+          "kind": "centre",
+          "url": null
+        }
+      ],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "理學碩士學位",
+            "認知神經科學",
+            "數據科學",
+            "人工智能應用",
+            "市場營銷分析",
+            "金融科技",
+            "數據戰略與合規管理",
+            "精準醫學",
+            "計算語言學",
+            "教學分析",
+            "智慧政務"
+          ],
+          "links": [
+            {
+              "name": "認知神經科學",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e7%a2%a9%e5%a3%ab%e8%aa%b2%e7%a8%8b/",
+              "pending": false
+            },
+            {
+              "name": "數據科學",
+              "url": "https://iaibs.um.edu.mo/zh-hant/cds-master-programme/",
+              "pending": false
+            },
+            {
+              "name": "人工智能應用",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e7%90%86%e5%ad%b8%e7%a2%a9%e5%a3%ab%e5%ad%b8%e4%bd%8d%ef%bc%88%e6%95%b8%e6%93%9a%e7%a7%91%e5%ad%b8%ef%bc%89-%e4%ba%ba%e5%b7%a5%e6%99%ba%e8%83%bd%e6%87%89%e7%94%a8%e5%b0%88%e6%a5%ad/",
+              "pending": false
+            },
+            {
+              "name": "市場營銷分析",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e7%90%86%e5%ad%b8%e7%a2%a9%e5%a3%ab%e5%ad%b8%e4%bd%8d%ef%bc%88%e6%95%b8%e6%93%9a%e7%a7%91%e5%ad%b8%ef%bc%89-%e5%b8%82%e5%a0%b4%e7%87%9f%e9%8a%b7%e5%88%86%e6%9e%90/",
+              "pending": false
+            },
+            {
+              "name": "金融科技",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e7%90%86%e5%ad%b8%e7%a2%a9%e5%a3%ab%e5%ad%b8%e4%bd%8d%ef%bc%88%e6%95%b8%e6%93%9a%e7%a7%91%e5%ad%b8%ef%bc%89-%e9%87%91%e8%9e%8d%e7%a7%91%e6%8a%80/",
+              "pending": false
+            },
+            {
+              "name": "數據戰略與合規管理",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e7%90%86%e5%ad%b8%e7%a2%a9%e5%a3%ab%e5%ad%b8%e4%bd%8d%ef%bc%88%e6%95%b8%e6%93%9a%e7%a7%91%e5%ad%b8%ef%bc%89-%e6%95%b8%e6%93%9a%e6%88%b0%e7%95%a5%e8%88%87%e5%90%88%e8%a6%8f%e7%ae%a1%e7%90%86/",
+              "pending": false
+            },
+            {
+              "name": "精準醫學",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e7%90%86%e5%ad%b8%e7%a2%a9%e5%a3%ab%e5%ad%b8%e4%bd%8d%ef%bc%88%e6%95%b8%e6%93%9a%e7%a7%91%e5%ad%b8%ef%bc%89-%e7%b2%be%e6%ba%96%e9%86%ab%e5%ad%b8/",
+              "pending": false
+            },
+            {
+              "name": "計算語言學",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e6%95%b8%e6%93%9a%e7%a7%91%e5%ad%b8-%e7%90%86%e5%ad%b8%e7%a2%a9%e5%a3%ab-%e8%a8%88%e7%ae%97%e8%aa%9e%e8%a8%80%e5%ad%b8%e5%b0%88%e6%a5%ad/",
+              "pending": false
+            },
+            {
+              "name": "教學分析",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e7%90%86%e5%ad%b8%e7%a2%a9%e5%a3%ab%e5%ad%b8%e4%bd%8d%ef%bc%88%e6%95%b8%e6%93%9a%e7%a7%91%e5%ad%b8%ef%bc%89-%e6%95%99%e5%ad%b8%e5%88%86%e6%9e%90/",
+              "pending": false
+            },
+            {
+              "name": "智慧政務",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e7%90%86%e5%ad%b8%e7%a2%a9%e5%a3%ab%e5%ad%b8%e4%bd%8d%ef%bc%88%e6%95%b8%e6%93%9a%e7%a7%91%e5%ad%b8%ef%bc%89-%e6%99%ba%e6%85%a7%e6%94%bf%e5%8b%99/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "哲學博士學位 (腦與認知科學)"
+          ],
+          "links": [
+            {
+              "name": "哲學博士學位 (腦與認知科學)",
+              "url": "https://iaibs.um.edu.mo/zh-hant/%e5%93%b2%e5%ad%b8%e5%8d%9a%e5%a3%ab%e5%ad%b8%e4%bd%8d%ef%bc%88%e8%85%a6%e8%88%87%e8%aa%8d%e7%9f%a5%e7%a7%91%e5%ad%b8%ef%bc%89/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "中華醫藥研究院",
+      "url": "https://sklqrcm.um.edu.mo/?lang=zh-hant",
+      "children": [],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "哲學碩士學位",
+            "中藥學",
+            "醫藥管理",
+            "藥物科學",
+            "理學碩士學位 (醫藥管理)"
+          ],
+          "links": [
+            {
+              "name": "中藥學",
+              "url": "https://sklqrcm.um.edu.mo/pmcmcms/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "醫藥管理",
+              "url": "https://sklqrcm.um.edu.mo/pmcmmad/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "藥物科學",
+              "url": "https://sklmqcm.um.edu.mo/pmcmps/?lang=zh-hant",
+              "pending": false
+            },
+            {
+              "name": "理學碩士學位 (醫藥管理)",
+              "url": "https://sklqrcm.um.edu.mo/mcmmadm/?lang=zh-hant",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        },
+        {
+          "level": "博士",
+          "lines": [
+            "哲學博士學位 (生物醫藥)"
+          ],
+          "links": [
+            {
+              "name": "哲學博士學位 (生物醫藥)",
+              "url": "https://sklqrcm.um.edu.mo/ycmdbs/?lang=zh-hant",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/doctoral-degrees-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "協同創新研究院",
+      "url": "https://ici.um.edu.mo/?lang=zh-hant",
+      "children": [
+        {
+          "name_zh_hant": "工程研究及檢測中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "創新創業中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "科學暨工程科普推廣中心",
+          "kind": "centre",
+          "url": null
+        },
+        {
+          "name_zh_hant": "澳門轉化醫學創新研究院",
+          "kind": "research_institute",
+          "url": null
+        }
+      ],
+      "programme_groups": [],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "微電子研究院",
+      "url": "https://ime.um.edu.mo/zh-hant/",
+      "children": [],
+      "programme_groups": [
+        {
+          "level": "碩士／學士後證書",
+          "lines": [
+            "理學碩士學位 (微電子學)",
+            "哲學碩士學位 (微電子學)"
+          ],
+          "links": [
+            {
+              "name": "理學碩士學位 (微電子學)",
+              "url": "https://ime.um.edu.mo/zh-hant/master-of-science-m-sc-of-microelectronics/course-study-plan/",
+              "pending": false
+            },
+            {
+              "name": "哲學碩士學位 (微電子學)",
+              "url": "https://ime.um.edu.mo/zh-hant/master-of-philosophy-m-phil-of-microelectronics/course-study-plan-mphil/",
+              "pending": false
+            }
+          ],
+          "source": "https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant",
+          "academicYear": "2027/2028"
+        }
+      ],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "智慧城市技術研究院",
+      "url": "https://skliotsc.um.edu.mo/?lang=zh-hant",
+      "children": [],
+      "programme_groups": [],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "亞太經濟與管理研究所",
+      "url": "http://apaemdev.pclan.umac.mo/?lang=zh-hant",
+      "children": [],
+      "programme_groups": [],
+      "primaryEligible": true
+    },
+    {
+      "name_zh_hant": "澳門研究中心",
+      "url": "https://cms.um.edu.mo/?lang=zh-hant",
+      "children": [],
+      "programme_groups": [],
+      "primaryEligible": true
+    }
+  ]
+}

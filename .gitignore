@@ -1,0 +1,11 @@
+__pycache__/
+research/*-source.html
+research/*-text.txt
+research/*-table.html
+research/*.pdf
+research/UM-2026-introduction.txt
+node_modules/
+.DS_Store
+dist/
+*.log
+test-results/
