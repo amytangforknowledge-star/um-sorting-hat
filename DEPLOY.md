@@ -8,7 +8,7 @@
 
 ## 小红书
 
-上传`dist/UM-XHS-1.0.0.zip`，不要再包一层目录。根目录包括：
+上传`dist/UM-XHS-1.0.1.zip`，不要再包一层目录。根目录包括：
 
 ```text
 index.html

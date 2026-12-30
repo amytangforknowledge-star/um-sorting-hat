@@ -3,7 +3,7 @@
 const D=window.UM_DATA,E=window.UMEngine,$=s=>document.querySelector(s),main=$('#main'),bg=$('#bgm');
 let lang='zh-Hans',answers=[],position=-1,nickname='',view='home',currentResult=null,revealTimer=null,renderToken=0,saveImage=null,audioEnabled=false,audioContext=null,previousView='home';
 const KEY='um-sorting-hat.v1',t=s=>lang==='zh-Hant'?String(s).replace(/./gu,c=>window.UM_TC?.[c]||c):String(s);
-function readStore(){try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&saved.version===D.version){answers=E.validateAnswers(saved.answers);nickname=typeof saved.nickname==='string'?Array.from(saved.nickname).slice(0,12).join(''):'';lang=saved.lang==='zh-Hant'?'zh-Hant':'zh-Hans';}}catch{}}
+function readStore(){try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved&&(saved.version===D.version||saved.version==='1.0.0')){answers=E.validateAnswers(saved.version===D.version?saved.answers:(Array.isArray(saved.answers)?saved.answers.slice(0,15):[]));nickname=typeof saved.nickname==='string'?Array.from(saved.nickname).slice(0,12).join(''):'';lang=saved.lang==='zh-Hant'?'zh-Hant':'zh-Hans';}}catch{}}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify({version:D.version,answers,nickname,lang}));}catch{}}
 function el(tag,props={},...children){const n=document.createElement(tag);for(const[k,v]of Object.entries(props)){if(k==='class')n.className=v;else if(k==='text')n.textContent=t(v);else if(k==='onClick')n.addEventListener('click',v);else if(k==='htmlFor')n.htmlFor=v;else n.setAttribute(k,v);}children.flat().filter(x=>x!==null&&x!==undefined).forEach(c=>n.append(c instanceof Node?c:document.createTextNode(t(c))));return n;}
 function button(text,fn,cls='secondary'){return el('button',{class:cls,text,onClick:fn,type:'button'});}
@@ -27,8 +27,8 @@ function quiz(){
  const stage=position<6?'认识你的步调':position<14?'寻找兴趣坐标':'沿线索继续探索';
  const wrap=el('section',{class:'quiz fade-in'},el('div',{class:'section-top'},el('span',{text:stage}),el('span',{text:String(position+1).padStart(2,'0')+' / 18'})),el('div',{class:'progress-track',role:'progressbar','aria-valuemin':'0','aria-valuemax':'18','aria-valuenow':String(position),'aria-label':t('答题进度')},el('div',{class:'progress-fill',style:'width:'+(position/18*100)+'%'})),el('div',{class:'question-number',text:'Chapter '+String(position+1).padStart(2,'0')}),el('h1',{text:q.title}),el('p',{class:'question-prompt',text:q.prompt}));
  const options=el('div',{class:'options'});
- q.options.forEach((o,index)=>{const b=el('button',{class:'option'+(answers[position]===index?' selected':''),'aria-pressed':String(answers[position]===index),type:'button',onClick:()=>choose(index)},el('span',{class:'letter',text:'ABCD'[index]}),el('span',{class:'option-text'},o.text,position>=14&&o.sub?el('small',{style:'display:block;opacity:.65;font-size:10px;margin-top:4px',text:o.sub}):null));options.append(b);});
- wrap.append(options,el('div',{class:'quiz-bottom'},button(position?'← 上一题':'← 返回首页',()=>{if(position){position--;render();focusMain();}else setView('home');},'text-button'),el('span',{class:'quiz-note',text:position>=14?'按兴趣继续选择；可跨回其他方向。':'没有标准答案，选更像自己的那一项。'})));main.append(wrap);
+ q.options.forEach((o,index)=>{const b=el('button',{class:'option'+(answers[position]===index?' selected':''),'aria-pressed':String(answers[position]===index),type:'button',onClick:()=>choose(index)},el('span',{class:'letter',text:'ABCD'[index]}),el('span',{class:'option-text'},o.text));options.append(b);});
+ wrap.append(options,el('div',{class:'quiz-bottom'},button(position?'← 上一题':'← 返回首页',()=>{if(position){position--;render();focusMain();}else setView('home');},'text-button'),el('span',{class:'quiz-note',text:'没有标准答案，选更像自己的那一项。'})));main.append(wrap);
 }
 function choose(index){
  cue();if(answers[position]!==index){answers=answers.slice(0,position);answers.push(index);}persist();
@@ -42,8 +42,7 @@ function result(){
  const traits=r.traits.map(x=>D.traits[x]);copy.append(el('p',{text:traits.join('；')+'。这些是本次选择里的叙事线索，不是固定的人格标签。'}));
  const ex=el('div',{class:'explain'},el('h3',{text:'为什么走到这里？'}));
  if(r.reasons.length)ex.append(el('p',{text:'你曾选择：'+r.reasons.map(x=>'「'+x.replace(/[。！]$/,'')+'」').join('，')+'。'}));
- ex.append(el('p',{text:'前8道兴趣选择生成探索候选；最后4题逐步细分。你最后确认保留的任务是：'+r.leaf.task}));
- if(!r.reasons.length)ex.append(el('p',{text:'你的最后选择跨出了最初的候选方向，因此这份结果主要依据后续细分与最终确认。'}));copy.append(ex);
+ ex.append(el('p',{text:'这份归属由整组兴趣与情境选择综合生成。后面的选择补充你探索问题的方式，没有任何一道题直接决定学院。你可以继续探索的方向是：'+r.leaf.task}));copy.append(ex);
  if(r.second)copy.append(el('h3',{text:r.unit.kind==='学院'?'也可以探索的归属':'另一条兴趣线索'}),el('p',{text:r.second.name+' · '+r.second.title}));
  if(r.unit.kind!=='学院'&&r.crossFaculty)copy.append(el('h3',{text:'跨学科学院推荐'}),el('p',{text:r.crossFaculty.name+'。这是兴趣关联，不是正式隶属或联合培养关系。'}));
  if(r.honours)copy.append(el('p',{class:'micro',text:'荣誉学院徽章依据本次选择涉及的兴趣类别生成，是游戏设定，不表示达到官方选拔要求。'}));
@@ -73,7 +72,7 @@ function openUnit(u){
  content.append(el('p',{class:'micro',text:'带“*”及待批准说明的课程保留官网状态，不表示已正式运行。课程归属、名称与招生安排以官方最新资料为准。'}));openDialog(u.name,content);
 }
 function openDialog(title,content){$('#dialog-title').textContent=t(title);$('#dialog-content').replaceChildren(content);if(!$('#info-dialog').open)$('#info-dialog').showModal();}
-function about(){const c=el('div',{},el('p',{text:D.method}),el('p',{text:'匹配规则：兴趣题积分除以各单位在题库中的可得分上限；所得顺序只用于产生下一阶段候选，不是录取概率。细分题覆盖下属方向，最后一题由参与者确认一条探索路径。6道人格题不参与学术归属排名。'}),el('p',{text:'所有题目、称号与匹配映射均为原创游戏设计。当前不是经过验证的心理测量工具；不会显示大五人格分数、百分位或能力结论。'}),el('p',{text:'隐私：不使用统计追踪、远程表单或云端数据库。音频与插画随包提供。答题与昵称保留在本设备，可随时清除。'}),el('p',{text:'创作者：唐杉。学校与第三方名称归各自权利人所有；本项目不使用官方校徽，不代表学校。'}),el('h3',{text:'官方资料来源'}));for(const s of D.sources)c.append(officialLink(s.url,s.name));c.append(button('清除本设备测试记录',()=>{answers=[];nickname='';persist();$('#info-dialog').close();setView('home');toast('本设备测试记录已清除。');},'secondary'));openDialog('方法、隐私与来源',c);}
+function about(){const c=el('div',{},el('p',{text:D.method}),el('p',{text:'匹配规则：8道基础兴趣题按各单位可得分上限归一化，占学术匹配计分的80%；第15题占5%，末3道情境题合计占15%。细分方向参考整组选择呈现的问题探索偏好。6道人格题不参与学术归属排名。积分不是录取概率，也不用于评价能力。'}),el('p',{text:'所有题目、称号与匹配映射均为原创游戏设计。当前不是经过验证的心理测量工具；不会显示大五人格分数、百分位或能力结论。'}),el('p',{text:'隐私：不使用统计追踪、远程表单或云端数据库。音频与插画随包提供。答题与昵称保留在本设备，可随时清除。'}),el('p',{text:'创作者：唐杉。学校与第三方名称归各自权利人所有；本项目不使用官方校徽，不代表学校。'}),el('h3',{text:'官方资料来源'}));for(const s of D.sources)c.append(officialLink(s.url,s.name));c.append(button('清除本设备测试记录',()=>{answers=[];nickname='';persist();$('#info-dialog').close();setView('home');toast('本设备测试记录已清除。');},'secondary'));openDialog('方法、隐私与来源',c);}
 async function drawCard(r){
  await document.fonts.ready;const canvas=document.createElement('canvas');canvas.width=1080;canvas.height=1540;const c=canvas.getContext('2d');
  c.fillStyle='#fcf7eb';c.fillRect(0,0,1080,1540);c.strokeStyle='#b58b48';c.lineWidth=2;c.strokeRect(35,35,1010,1470);c.lineWidth=1;c.strokeRect(48,48,984,1444);

@@ -22,14 +22,14 @@ def build():
  css=(ROOT/'style.css').read_text();app=(ROOT/'app.js').read_text();engine=(ROOT/'engine.js').read_text()
  offline=html.replace('<link rel="stylesheet" href="style.css">','<style>'+css+'</style>').replace('<script src="data.js"></script>','<script>'+datajs+'window.UM_ASSETS='+jsjson({k:v for k,v in assets.items() if k!='music'})+';</script>').replace('<script src="engine.js"></script>','<script>'+engine+'</script>').replace('<script src="app.js"></script>','<script>'+app+'</script>').replace('src="assets/music.mp3"','src="'+assets['music']+'"').replace('href="assets/icon.svg"','href="'+assets['icon']+'"')
  dist=ROOT/'dist';dist.mkdir(exist_ok=True)
- (dist/'UM-Offline.html').write_text(offline)
+ (dist/('UM-Offline-'+data['version']+'.html')).write_text(offline)
  editor_payload={'original':data,'tc':tc,'assets':assets,'html':html,'css':css,'app':app,'engine':engine}
  editor=(ROOT/'editor.tpl').read_text().replace('__CSS__',css).replace('__EDITOR_PAYLOAD__','const UM_EDITOR='+jsjson(editor_payload)+';')
  (ROOT/'editor.html').write_text(editor)
  files=['index.html','style.css','data.js','engine.js','app.js','assets/hat.svg','assets/icon.svg','assets/music.mp3']
- for name,extra in [('UM-Web-1.0.0.zip',['editor.html']),('UM-XHS-1.0.0.zip',[])]:
+ for name,extra in [('UM-Web-'+data['version']+'.zip',['editor.html']),('UM-XHS-'+data['version']+'.zip',[])]:
   with zipfile.ZipFile(dist/name,'w',zipfile.ZIP_DEFLATED) as z:
    for f in files+extra:z.write(ROOT/f,f)
- (dist/'UM-Editor.html').write_text(editor)
+ (dist/('UM-Editor-'+data['version']+'.html')).write_text(editor)
  print(json.dumps({'outputs':[{'name':p.name,'bytes':p.stat().st_size}for p in dist.iterdir() if p.is_file()]},ensure_ascii=False))
 if __name__=='__main__':build()

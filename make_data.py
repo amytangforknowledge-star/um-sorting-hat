@@ -162,14 +162,38 @@ for u in units:
             leaves.append({'id':u['id']+'-'+str(n),'unit':u['id'],'name':name,'short':name,'kind':category,'category':category,'url':record['url'],'task':'围绕「'+name+'」，提出一个能被认真研究的问题。'})
 for l in leaves:
     l.setdefault('category','学系、中心与研究方向')
-data={'version':'1.0.0','checked':'2026-12-30','units':units,'leaves':leaves,'personality':personality,'interest':interest,
+facet_rows=[
+ [['story','creative'],['systems','practice'],['people','justice'],['planning']],
+ [['mechanism','evidence'],['mechanism','people'],['systems','evidence'],['people','mechanism']],
+ [['mechanism'],['systems','practice'],['people','justice'],['story','creative']],
+ [['learning','people'],['planning'],['justice'],['people','mechanism']],
+ [['story'],['systems','justice'],['justice'],['learning','people']],
+ [['practice','systems'],['creative'],['evidence','mechanism'],['planning']],
+ [['mechanism','evidence'],['people'],['story'],['systems','planning']],
+ [['learning','people'],['practice'],['mechanism','evidence'],['creative','story']]
+]
+for q,row in zip(interest,facet_rows):
+    for o,facets in zip(q['options'],row):o['facets']=facets
+data={'version':'1.0.1','checked':'2026-12-30','units':units,'leaves':leaves,'personality':personality,'interest':interest,
  'adaptivePrompts':[
  {'title':'四扇门，同时亮了灯','prompt':'地图走到这里，分院帽想再听一次你的选择。四份校园任务里，你更愿意投入哪一份？'},
- {'title':'今晚，实验室与工作室都不关门','prompt':'你选的门后还有几条路。先挑一组最让你想继续追问的方向。'},
- {'title':'留下一个愿意慢慢研究的问题','prompt':'现在把范围缩小一点。你更想把接下来的时间交给哪一项？'},
- {'title':'出发之前，再看一次地图','prompt':'分院帽把你刚刚探索的方向与其他可能放在一起。此刻，你最想真正开始的是哪一份任务？这一题将确认你的最终探索归属。'}],
+ {'title':'闭馆之后，桌上的东西还醒着','prompt':'伍宜孙图书馆里，一张桌子忽然亮了起来。桌上的四件东西都在轻轻发光，你会先拿起：','options':[
+  {'text':'一本被改了三次结尾的校园日记，空白页上写着“你觉得呢？”','facets':['story','creative'],'units':{'fah':3,'ias':2,'fds':2,'cms':1}},
+  {'text':'一只走时忽快忽慢的怀表，背面留着几个奇怪刻度。','facets':['mechanism','evidence'],'units':{'fsc':3,'iapme':3,'feg':2,'ime':2,'icms':1,'fmd':1}},
+  {'text':'一叠互相矛盾的匿名纸条，却都提到了同一件小事。','facets':['people','justice'],'units':{'fss':3,'fll':3,'cms':2,'fed':1,'iaibs':1}},
+  {'text':'一张会随着人流改变的地图，角落一直闪着一个小点。','facets':['systems','planning'],'units':{'isct':3,'fic':3,'iaibs':2,'apaem':2,'ici':2,'fba':1}}]},
+ {'title':'分院帽只够发一条消息','prompt':'同伴对同一条神秘留言提出了四种解释。分院帽的电量只够发一条消息，你想先发：','options':[
+  {'text':'“哪一条新线索，能让我们分清这几种解释？”','facets':['evidence'],'units':{'fsc':2,'icms':2,'iapme':2,'fmd':2,'fic':2,'iaibs':2,'ime':2,'fll':1}},
+  {'text':'“先问问留下它的人，当时究竟遇到了什么。”','facets':['people'],'units':{'fss':3,'fed':2,'fmd':2,'cms':2,'fll':2,'fah':1}},
+  {'text':'“把几种说法摆在一起，也许它们各自看见了一部分。”','facets':['integration'],'units':{'ias':3,'apaem':2,'iaibs':2,'fsc':1,'fba':1,'fah':1}},
+  {'text':'“先照其中一种办法做个小尝试，看看会发生什么。”','facets':['practice'],'units':{'ici':3,'feg':3,'fds':2,'ime':2,'isct':2,'fed':1}}]},
+ {'title':'出发之前，再看一次地图','prompt':'校园奇遇快结束了。分院帽只能替你保管一件东西，等下一次见面时还给你。你交给它：','options':[
+  {'text':'一份还没讲完的访谈记录，里面藏着不同人的日常。','facets':['people','story'],'units':{'fss':3,'fah':2,'cms':2,'fed':1,'fmd':1,'fll':1}},
+  {'text':'一张删改了很多次的草图，终于有点接近心里的样子。','facets':['creative'],'units':{'fds':3,'feg':1,'fah':1,'ime':1,'iapme':1}},
+  {'text':'一本记着失败和意外的观察本，下次还想接着验证。','facets':['mechanism','evidence'],'units':{'fsc':3,'iapme':3,'icms':3,'iaibs':2,'fic':2,'fmd':2,'ime':2}},
+  {'text':'一份能让伙伴继续接手的行动计划，空白处留给未来。','facets':['planning','practice'],'units':{'fba':3,'ici':3,'apaem':2,'isct':2,'fed':1,'fll':1,'feg':1}}]}],
  'traits':{'探索':'愿意为新的可能留一扇门','求知':'习惯追问解释与证据','联结':'愿意通过交流理解世界','体察':'会留意他人的处境与感受','规划':'喜欢为想法安排可执行的下一步','沉静':'愿意先观察，再慢慢回应'},
- 'method':'原创校园情境题，受大五人格概念启发，但不是标准大五量表。前6题只生成行为偏好叙述；后8题按各单位可得分上限归一化，生成候选路径；4道细分题逐步展开方向，最后一题由参与者确认一条兴趣路径。结果为娱乐兴趣匹配，不代表录取、能力评估或心理诊断。',
+ 'method':'原创校园情境题，受大五人格概念启发，但不是标准大五量表。前6题只生成行为偏好叙述；其后12题综合计分，自动生成学术归属。答题时不显示候选单位或专业名称，没有自行选定学院的步骤。结果为娱乐兴趣匹配，不代表录取、能力评估或心理诊断。',
  'sources':[
  {'name':'现行学术单位及下属目录','url':'https://www.um.edu.mo/zh-hant/academics/'},
  {'name':'硕士及学士后课程目录（2027/2028）','url':'https://grs.um.edu.mo/index.php/prospective-students/master-postgraduate-certificate-diploma-programmes/?lang=zh-hant'},
